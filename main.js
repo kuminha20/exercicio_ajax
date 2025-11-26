@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const githubApiUrl = 'https://api.github.com/users/ogiansouza';
+    const githubApiUrl = 'https://api.github.com/users/kuminha20';
 
     async function fetchGithubProfile() {
         try {
